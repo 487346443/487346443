@@ -21,9 +21,11 @@
 ---
 
 ### 📊 我的GitHub数据
-![你的GitHub活跃度](https://github-readme-stats.vercel.app/api?username=487346443&show_icons=true&theme=default&hide_border=true)
-![常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=487346443&layout=compact&hide_border=true)
-
+![提交热力图](https://github-readme-activity-graph.vercel.app/graph?username=487346443&theme=github-light)
+![访客统计](https://visitor-badge.laobi.icu/badge?page_id=487346443.487346443)
+![Excel](https://img.shields.io/badge/Excel-数据处理-217346?style=flat-square&logo=microsoft-excel)
+![Python](https://img.shields.io/badge/Python-入门学习-3776AB?style=flat-square&logo=python)
+![温室自动化](https://img.shields.io/badge/温室自动化-方案设计-9cf?style=flat-square)
 ---
 
 ### 📁 我的核心项目
